@@ -10,6 +10,66 @@
     "pinned": true
   },
   {
+    "id": "71e6967f9e5f",
+    "time": "2026-11-28T22:28:01Z",
+    "title": "Iran reportedly used Starlink in military operations against U.S.",
+    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "611eded831be",
+    "time": "2026-11-28T21:44:33Z",
+    "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+    "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo&#8230;\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "9f8c35367d7f",
+    "time": "2026-11-28T20:45:00Z",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "546cef9fccb2",
+    "time": "2026-11-28T18:01:02Z",
+    "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+    "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "5fdf54240c32",
+    "time": "2026-11-28T17:46:47Z",
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "a220452260a5",
+    "time": "2026-11-28T17:01:02Z",
+    "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+    "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
     "id": "e576bd2f1c0a",
     "time": "2026-11-28T13:28:00Z",
     "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
@@ -106,16 +166,6 @@
     "summary": "OpenAI says a billing mistake made its new AI models cheaper to use than intended. Subscribers will now burn through their allowances faster, but get a free one-time usage reset.",
     "source": "Decrypt",
     "source_url": "https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "aaa2a1ecf539",
-    "time": "2026-11-26T14:38:55Z",
-    "title": "Elon Musk Says ‘Multiplanetary’ SpaceX Could Be Worth $118 Quintillion. Yes, Quintillion",
-    "summary": "The SpaceX founder claims the firm could one day be worth a million times the global economy, as he pledges free shares to American children.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384043/elon-musk-says-multiplanetary-spacex-could-be-worth-118-quintillion-yes-quintillion",
     "category": "IPO动态",
     "pinned": false
   },
