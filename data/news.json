@@ -10,6 +10,26 @@
     "pinned": true
   },
   {
+    "id": "a19fbecdc57f",
+    "time": "2026-11-29T19:46:59Z",
+    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "ac5485ead3c3",
+    "time": "2026-11-29T18:38:49Z",
+    "title": "Trump-backed crypto token takes another dive",
+    "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
     "id": "6ca5dcd43d20",
     "time": "2026-11-29T07:55:00Z",
     "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
@@ -20,20 +40,10 @@
     "pinned": false
   },
   {
-    "id": "71e6967f9e5f",
-    "time": "2026-11-28T22:28:01Z",
-    "title": "Iran reportedly used Starlink in military operations against U.S.",
-    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "611eded831be",
+    "id": "b84b283aa736",
     "time": "2026-11-28T21:44:33Z",
-    "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
-    "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo&#8230;\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
+    "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
+    "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply&#8230;\nThe post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
     "category": "成份股",
@@ -167,46 +177,6 @@
     "source": "TechCrunch",
     "source_url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
     "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "281764721454",
-    "time": "2026-11-26T15:11:14Z",
-    "title": "OpenAI Fixes ChatGPT Billing Error, Promises to Make it 40% Worse",
-    "summary": "OpenAI says a billing mistake made its new AI models cheaper to use than intended. Subscribers will now burn through their allowances faster, but get a free one-time usage reset.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "afecb02ea5dc",
-    "time": "2026-11-25T20:56:44Z",
-    "title": "FCC approves SpaceX plan to put AI data centers in space",
-    "summary": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "ab48a719fb54",
-    "time": "2026-11-25T20:03:27Z",
-    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-    "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "dff98af15631",
-    "time": "2026-11-25T19:44:24Z",
-    "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-    "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-    "category": "IPO动态",
     "pinned": false
   },
   {
