@@ -10,6 +10,36 @@
     "pinned": true
   },
   {
+    "id": "fa4b7007a2a7",
+    "time": "2026-11-30T03:00:46Z",
+    "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+    "summary": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "aa61f0906903",
+    "time": "2026-11-30T00:00:00Z",
+    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+    "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "a41dbe773630",
+    "time": "2026-11-29T23:10:47Z",
+    "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+    "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "a19fbecdc57f",
     "time": "2026-11-29T19:46:59Z",
     "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
@@ -37,16 +67,6 @@
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "b84b283aa736",
-    "time": "2026-11-28T21:44:33Z",
-    "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-    "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply&#8230;\nThe post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-    "category": "成份股",
     "pinned": false
   },
   {
@@ -150,16 +170,6 @@
     "pinned": false
   },
   {
-    "id": "9659e26b9b5d",
-    "time": "2026-11-26T22:40:55Z",
-    "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-    "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1&#8230;\nThe post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
     "id": "4ece485873f3",
     "time": "2026-11-26T19:31:50Z",
     "title": "X finally gets parental controls after 20 years",
@@ -177,26 +187,6 @@
     "source": "TechCrunch",
     "source_url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
     "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "02e698a50950",
-    "time": "2026-11-25T01:06:02Z",
-    "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-    "summary": "Ten rockets are set to launch over the next week, with three visiting two different&#8230;\nThe post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "4bbcfd04110a",
-    "time": "2026-11-20T19:49:06Z",
-    "title": "Following Ship 42’s catch, SpaceX looks to the future",
-    "summary": "On Nov. 14, 2026, SpaceX made spaceflight history as teams brought Ship 42 back from&#8230;\nThe post Following Ship 42&#8217;s catch, SpaceX looks to the future appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/",
-    "category": "IPO动态",
     "pinned": false
   }
 ]
