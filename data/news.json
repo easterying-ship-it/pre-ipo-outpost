@@ -10,6 +10,96 @@
     "pinned": true
   },
   {
+    "id": "31a1b77efb71",
+    "time": "2026-11-30T20:09:28Z",
+    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "ead4d2f31d86",
+    "time": "2026-11-30T19:26:45Z",
+    "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+    "summary": "The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "ddef7a6e754d",
+    "time": "2026-11-30T18:48:50Z",
+    "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
+    "summary": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "6614c02478bd",
+    "time": "2026-11-30T17:12:32Z",
+    "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+    "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "61f3891694ce",
+    "time": "2026-11-30T16:36:27Z",
+    "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
+    "summary": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "52b3422c1d32",
+    "time": "2026-11-30T15:59:45Z",
+    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "1ca21a66ea3d",
+    "time": "2026-11-30T14:11:43Z",
+    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "42d40dfedf27",
+    "time": "2026-11-30T13:07:10Z",
+    "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+    "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "f84b2d79ec1f",
+    "time": "2026-11-30T10:29:56Z",
+    "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+    "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
     "id": "fa4b7007a2a7",
     "time": "2026-11-30T03:00:46Z",
     "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
@@ -40,26 +130,6 @@
     "pinned": false
   },
   {
-    "id": "a19fbecdc57f",
-    "time": "2026-11-29T19:46:59Z",
-    "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-    "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "ac5485ead3c3",
-    "time": "2026-11-29T18:38:49Z",
-    "title": "Trump-backed crypto token takes another dive",
-    "summary": "The WLFI token has fallen more than 90% from its all-time high.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
     "id": "6ca5dcd43d20",
     "time": "2026-11-29T07:55:00Z",
     "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
@@ -70,13 +140,13 @@
     "pinned": false
   },
   {
-    "id": "9f8c35367d7f",
-    "time": "2026-11-28T20:45:00Z",
-    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-    "category": "IPO动态",
+    "id": "b84b283aa736",
+    "time": "2026-11-28T21:44:33Z",
+    "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
+    "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply&#8230;\nThe post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
+    "category": "成份股",
     "pinned": false
   },
   {
@@ -87,16 +157,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
     "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "5fdf54240c32",
-    "time": "2026-11-28T17:46:47Z",
-    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-    "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-    "category": "IPO动态",
     "pinned": false
   },
   {
@@ -130,62 +190,22 @@
     "pinned": false
   },
   {
-    "id": "00e1eb37670d",
-    "time": "2026-11-27T21:15:29Z",
-    "title": "Franklin Templeton makes room for HYPE in crypto index ETF",
-    "summary": "The addition comes as US spot investment products tracking Hyperliquid’s native token reach $266.5 million in assets under management.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/franklin-templeton-hype-crypto-index-etf?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
+    "id": "9659e26b9b5d",
+    "time": "2026-11-26T22:40:55Z",
+    "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
+    "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1&#8230;\nThe post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
+    "category": "成份股",
     "pinned": false
   },
   {
-    "id": "e15cef297984",
-    "time": "2026-11-27T16:48:51Z",
-    "title": "Bitcoin price drops below $59K as Anthropic joins tech stock rebound",
-    "summary": "Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "e96f8212dbdb",
-    "time": "2026-11-27T13:44:00Z",
-    "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-    "summary": "Binance is hiring for equity capital markets roles, including an analyst to develop tokenized equity products and assess prospective issuers.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "c931c064048f",
-    "time": "2026-11-27T10:26:06Z",
-    "title": "Bluefin to shut down perps, refocus on spot trading and tokenized RWAs",
-    "summary": "Bluefin will close its perps platform on Dec. 4, exiting a shrinking Sui market where it once handled over $500 million in daily trades.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/bluefin-shut-down-perps-refocus-spot-trading-tokenized-rwas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "4ece485873f3",
-    "time": "2026-11-26T19:31:50Z",
-    "title": "X finally gets parental controls after 20 years",
-    "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "915ab4912f66",
-    "time": "2026-11-26T16:00:00Z",
-    "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-    "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+    "id": "02e698a50950",
+    "time": "2026-11-25T01:06:02Z",
+    "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
+    "summary": "Ten rockets are set to launch over the next week, with three visiting two different&#8230;\nThe post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
     "category": "成份股",
     "pinned": false
   }
