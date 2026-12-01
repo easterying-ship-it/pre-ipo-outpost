@@ -10,6 +10,76 @@
     "pinned": true
   },
   {
+    "id": "9a78c063a4a6",
+    "time": "2026-12-01T11:51:15Z",
+    "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+    "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "2d6d5a8eeb98",
+    "time": "2026-12-01T00:37:27Z",
+    "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+    "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "aa34197bbaed",
+    "time": "2026-11-30T22:42:35Z",
+    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+    "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "f84aa1121045",
+    "time": "2026-11-30T22:16:24Z",
+    "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+    "summary": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "ae0298b2fc54",
+    "time": "2026-11-30T21:26:02Z",
+    "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+    "summary": "The Claude developer is postponing its next major training run until January and introducing a two-week waiting period before new frontier models can help build even more capable AI systems.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "77c2e4df3771",
+    "time": "2026-11-30T21:17:40Z",
+    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "26c7ddbcdc47",
+    "time": "2026-11-30T21:08:37Z",
+    "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+    "summary": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "31a1b77efb71",
     "time": "2026-11-30T20:09:28Z",
     "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
@@ -70,16 +140,6 @@
     "pinned": false
   },
   {
-    "id": "1ca21a66ea3d",
-    "time": "2026-11-30T14:11:43Z",
-    "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-    "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "42d40dfedf27",
     "time": "2026-11-30T13:07:10Z",
     "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
@@ -100,46 +160,6 @@
     "pinned": false
   },
   {
-    "id": "fa4b7007a2a7",
-    "time": "2026-11-30T03:00:46Z",
-    "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
-    "summary": "The two companies, with a combined market capitalization of $3.4 trillion, would be the biggest corporate deal in history.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "aa61f0906903",
-    "time": "2026-11-30T00:00:00Z",
-    "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-    "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "a41dbe773630",
-    "time": "2026-11-29T23:10:47Z",
-    "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
-    "summary": "Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "6ca5dcd43d20",
-    "time": "2026-11-29T07:55:00Z",
-    "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-    "summary": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "b84b283aa736",
     "time": "2026-11-28T21:44:33Z",
     "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
@@ -147,46 +167,6 @@
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
     "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "546cef9fccb2",
-    "time": "2026-11-28T18:01:02Z",
-    "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
-    "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "a220452260a5",
-    "time": "2026-11-28T17:01:02Z",
-    "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-    "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "e576bd2f1c0a",
-    "time": "2026-11-28T13:28:00Z",
-    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-    "summary": "Sun also urged exchanges to issue warnings, restrict deposits and require disclosure of where funds had gone.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/justin-sun-calls-for-trump-family-linked-wlfi-token-to-be-delisted?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "3e7a14c96fbe",
-    "time": "2026-11-27T21:46:03Z",
-    "title": "OpenAI Turns the Tables on Apple With Its Own Trade-Secret Theft Claims",
-    "summary": "The ChatGPT maker’s counterclaims flip the script on a dispute Apple started in July, alleging the iPhone maker took its trade secrets and pressured shared hardware suppliers to freeze it out of the AI-device race.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
-    "category": "IPO动态",
     "pinned": false
   },
   {
