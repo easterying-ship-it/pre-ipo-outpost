@@ -10,43 +10,103 @@
     "pinned": true
   },
   {
-    "id": "9a78c063a4a6",
-    "time": "2026-12-01T11:51:15Z",
-    "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
-    "summary": "AI is helping researchers develop SHRINCS+, a quantum-resistant signature scheme, while Anthropic’s research draws criticism over its hype.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "f8e92496737a",
+    "time": "2026-12-02T13:00:00Z",
+    "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+    "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
     "category": "IPO动态",
     "pinned": false
   },
   {
-    "id": "2d6d5a8eeb98",
-    "time": "2026-12-01T00:37:27Z",
-    "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
-    "summary": "Anthropic CEO Dario Amodei also said it was pausing pretraining for its latest model by six weeks to improve safety and security.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "1af7d1cbb760",
+    "time": "2026-12-01T22:36:03Z",
+    "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
+    "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
     "category": "IPO动态",
     "pinned": false
   },
   {
-    "id": "aa34197bbaed",
-    "time": "2026-11-30T22:42:35Z",
-    "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
-    "summary": "Gate said customers could get their USD1 back the day after requesting it, but the lending pool behind its yield product has almost no tokens left to withdraw.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
+    "id": "8b54483725c5",
+    "time": "2026-12-01T21:31:12Z",
+    "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+    "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+    "category": "成份股",
     "pinned": false
   },
   {
-    "id": "f84aa1121045",
-    "time": "2026-11-30T22:16:24Z",
-    "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
-    "summary": "The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by Sky co-founder Rune Christensen’s company to the stUSDS lending pool.",
+    "id": "e088bd3d6b8c",
+    "time": "2026-12-01T20:16:23Z",
+    "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+    "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "d8ddae38dbb7",
+    "time": "2026-12-01T20:16:02Z",
+    "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
+    "summary": "Anthropic's AI found a theoretical attack on post-quantum crypto. But experts aren't worried... for now at least.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384360/anthropic-break-cryptography-why-nobody-panicking",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "00dc2319e168",
+    "time": "2026-12-01T19:38:52Z",
+    "title": "AI data startup Eon raises $250M at $7B valuation",
+    "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "7a669badcf6e",
+    "time": "2026-12-01T18:59:25Z",
+    "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+    "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "ae6182f91121",
+    "time": "2026-12-01T17:00:54Z",
+    "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
+    "summary": "After days of speculation about broken encryption, Anthropic published four research papers that pose no practical threat to existing security systems. We've seen this kind of AI research hype before.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "e43f538ead3b",
+    "time": "2026-12-01T13:53:35Z",
+    "title": "ECB digital euro initiative draws interest from 130 institutions",
+    "summary": "ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays.",
     "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
+    "source_url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "7c43e5c89874",
+    "time": "2026-12-01T13:21:13Z",
+    "title": "Morning Minute: Anthropic Publishes Its Incident Review and Crypto Is Safe",
+    "summary": "The Cryptography Incident Review Group published its first statement and crypto as we know it is safe (for now).",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384302/morning-minute-anthropic-publishes-its-incident-review-and-crypto-is-safe",
+    "category": "IPO动态",
     "pinned": false
   },
   {
@@ -57,136 +117,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "77c2e4df3771",
-    "time": "2026-11-30T21:17:40Z",
-    "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-    "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "26c7ddbcdc47",
-    "time": "2026-11-30T21:08:37Z",
-    "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
-    "summary": "Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "31a1b77efb71",
-    "time": "2026-11-30T20:09:28Z",
-    "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-    "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "ead4d2f31d86",
-    "time": "2026-11-30T19:26:45Z",
-    "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
-    "summary": "The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "ddef7a6e754d",
-    "time": "2026-11-30T18:48:50Z",
-    "title": "SpaceX-Tesla Merger Is Getting Closer—And With It, a $1.8 Billion Bitcoin Pile",
-    "summary": "The all-stock deal, which could close by year’s end and create a roughly $3.5 trillion entity, would consolidate Tesla’s and SpaceX’s combined 30,000-plus BTC.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384262/spacex-tesla-merger-getting-closer-1-8-billion-bitcoin-pile",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "6614c02478bd",
-    "time": "2026-11-30T17:12:32Z",
-    "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
-    "summary": "Bitcoin fell to $58,366 despite a rebound in tech stocks, as traders awaited Nvidia CEO Jensen Huang’s congressional appearance Tuesday.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "61f3891694ce",
-    "time": "2026-11-30T16:36:27Z",
-    "title": "Anthropic’s Rumored Crypto Breakthrough Is Real, But Bitcoin Is Safe, Cryptographer Says",
-    "summary": "Applied cryptographer Nadim Kobeissi says Anthropic’s forthcoming cryptanalysis result is real and “very significant,” but doesn’t involve RSA or threaten Bitcoin or Ethereum as they’re deployed today.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384254/anthropic-crypto-breakthrough-real-bitcoin-safe-cryptography",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "52b3422c1d32",
-    "time": "2026-11-30T15:59:45Z",
-    "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-    "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "42d40dfedf27",
-    "time": "2026-11-30T13:07:10Z",
-    "title": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
-    "summary": "Selected Hong Kong stocks will also be offered as tokenized bStocks, with round-the-clock trading and conversion into underlying shares.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "f84b2d79ec1f",
-    "time": "2026-11-30T10:29:56Z",
-    "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
-    "summary": "World Liberty blamed Binance's automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "b84b283aa736",
-    "time": "2026-11-28T21:44:33Z",
-    "title": "Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission",
-    "summary": "On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply&#8230;\nThe post Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "9659e26b9b5d",
-    "time": "2026-11-26T22:40:55Z",
-    "title": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-    "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1&#8230;\nThe post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "02e698a50950",
-    "time": "2026-11-25T01:06:02Z",
-    "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-    "summary": "Ten rockets are set to launch over the next week, with three visiting two different&#8230;\nThe post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
-    "category": "成份股",
     "pinned": false
   }
 ]
