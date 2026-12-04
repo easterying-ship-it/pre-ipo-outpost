@@ -10,6 +10,76 @@
     "pinned": true
   },
   {
+    "id": "91f7830e2450",
+    "time": "2026-12-04T01:44:23Z",
+    "title": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
+    "summary": "美國監管機構批准SpaceX推進部署多達100萬顆衛星的計劃，引發專家批評。",
+    "source": "BBC中文",
+    "source_url": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "bdc8a80987f4",
+    "time": "2026-12-04T00:38:56Z",
+    "title": "T. Rowe Price raises $880M for late-stage startups",
+    "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "f1c089bc08d5",
+    "time": "2026-12-03T23:49:46Z",
+    "title": "Inference startup Baseten raises $3B at $30B valuation",
+    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "15fa617755cf",
+    "time": "2026-12-03T22:06:03Z",
+    "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+    "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "8c7a90be2700",
+    "time": "2026-12-03T21:58:21Z",
+    "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+    "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "80c518484184",
+    "time": "2026-12-03T21:43:28Z",
+    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+    "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "3524a14bfd12",
+    "time": "2026-12-03T19:38:02Z",
+    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+    "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "966ce888f518",
     "time": "2026-12-03T16:31:02Z",
     "title": "This Week, Crypto Remembered What Its Name Means",
@@ -50,26 +120,6 @@
     "pinned": false
   },
   {
-    "id": "76b2d335eac9",
-    "time": "2026-12-03T05:00:00Z",
-    "title": "Tiger Global in talks to back India’s BharatPe at a steep valuation cut",
-    "summary": "BharatPe is seeking around $100 million in fresh funding at different valuations for existing and new investors.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "9926e5007f95",
-    "time": "2026-12-03T02:10:36Z",
-    "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-    "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "65a6e1d76fa7",
     "time": "2026-12-02T22:46:05Z",
     "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
@@ -77,16 +127,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "2af8a0351049",
-    "time": "2026-12-02T22:04:48Z",
-    "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-    "summary": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
     "pinned": false
   },
   {
