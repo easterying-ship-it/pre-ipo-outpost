@@ -10,6 +10,16 @@
     "pinned": true
   },
   {
+    "id": "9a823c14abba",
+    "time": "2026-12-05T20:22:40Z",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "4f9f4fa0942d",
     "time": "2026-12-05T01:29:08Z",
     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -70,6 +80,16 @@
     "pinned": false
   },
   {
+    "id": "82af3fbfc994",
+    "time": "2026-12-04T18:15:47Z",
+    "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
+    "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "6ec4cd5f0c48",
     "time": "2026-12-04T17:02:57Z",
     "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
@@ -110,32 +130,22 @@
     "pinned": false
   },
   {
-    "id": "f1c089bc08d5",
-    "time": "2026-12-03T23:49:46Z",
-    "title": "Inference startup Baseten raises $3B at $30B valuation",
-    "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+    "id": "15fa617755cf",
+    "time": "2026-12-03T22:06:03Z",
+    "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
+    "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
     "category": "IPO动态",
     "pinned": false
   },
   {
-    "id": "8c7a90be2700",
-    "time": "2026-12-03T21:58:21Z",
-    "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-    "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "80c518484184",
-    "time": "2026-12-03T21:43:28Z",
-    "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-    "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "id": "3524a14bfd12",
+    "time": "2026-12-03T19:38:02Z",
+    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
+    "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
     "category": "IPO动态",
     "pinned": false
   },
