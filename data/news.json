@@ -10,9 +10,59 @@
     "pinned": true
   },
   {
-    "id": "4aaa01bd8dae",
+    "id": "4f9f4fa0942d",
+    "time": "2026-12-05T01:29:08Z",
+    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "ea4f8e05bf35",
+    "time": "2026-12-05T00:14:47Z",
+    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "b9eb7153d63a",
+    "time": "2026-12-04T21:08:03Z",
+    "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
+    "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for&#8230;\nThe post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "f6d2d3afa070",
+    "time": "2026-12-04T21:02:42Z",
+    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "bbce9a28071b",
+    "time": "2026-12-04T20:39:45Z",
+    "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+    "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "3aaae30c09e3",
     "time": "2026-12-04T19:52:10Z",
-    "title": "Token Terminal to acquire Artemis’s crypto data business",
+    "title": "Token Terminal to acquire Artemis’ crypto data business",
     "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -130,16 +180,6 @@
     "pinned": false
   },
   {
-    "id": "93f04489e606",
-    "time": "2026-12-03T13:52:44Z",
-    "title": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE",
-    "summary": "An attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
     "id": "0411bd5f2a2b",
     "time": "2026-12-01T15:44:49Z",
     "title": "Starship V3 build and test timelines point toward rapid cadence",
@@ -166,16 +206,6 @@
     "summary": "The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1&#8230;\nThe post FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040 appeared first on NASASpaceFlight.com.",
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "02e698a50950",
-    "time": "2026-11-25T01:06:02Z",
-    "title": "Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions",
-    "summary": "Ten rockets are set to launch over the next week, with three visiting two different&#8230;\nThe post Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/11/launch-preview-112426/",
     "category": "成份股",
     "pinned": false
   }
