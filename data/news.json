@@ -10,6 +10,36 @@
     "pinned": true
   },
   {
+    "id": "0c00839d60af",
+    "time": "2026-12-06T11:37:58Z",
+    "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+    "summary": "The AI firms say their discoveries don't affect post-quantum standards, as Bitcoin holders lock in a record $9 billion in losses in two days.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "2a83a40c7ce6",
+    "time": "2026-12-06T07:40:00Z",
+    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+    "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "7f29513d1845",
+    "time": "2026-12-06T04:35:43Z",
+    "title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
+    "summary": "這兩家公司表示，他們發現了安全系統中的漏洞，並已將此情況揭露給美國國家安全局。",
+    "source": "BBC中文",
+    "source_url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "9a823c14abba",
     "time": "2026-12-05T20:22:40Z",
     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -110,16 +140,6 @@
     "pinned": false
   },
   {
-    "id": "91f7830e2450",
-    "time": "2026-12-04T01:44:23Z",
-    "title": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
-    "summary": "美國監管機構批准SpaceX推進部署多達100萬顆衛星的計劃，引發專家批評。",
-    "source": "BBC中文",
-    "source_url": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "bdc8a80987f4",
     "time": "2026-12-04T00:38:56Z",
     "title": "T. Rowe Price raises $880M for late-stage startups",
@@ -136,16 +156,6 @@
     "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
     "source": "Decrypt",
     "source_url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "3524a14bfd12",
-    "time": "2026-12-03T19:38:02Z",
-    "title": "Elon Musk Says Bitcoin Is 'Safe for Now': What Does That Mean Exactly?",
-    "summary": "A cryptic tweet from Elon Musk followed warnings from the U.S. government and tech giants about cryptography. Here's what is known about the potential threat to Bitcoin and its security.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384526/elon-musk-bitcoin-safe-for-now-what-does-that-mean-exactly",
     "category": "IPO动态",
     "pinned": false
   },
