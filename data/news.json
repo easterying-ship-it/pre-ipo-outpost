@@ -10,6 +10,56 @@
     "pinned": true
   },
   {
+    "id": "c482aae1257a",
+    "time": "2026-12-07T14:09:15Z",
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "babb5c6842d0",
+    "time": "2026-12-07T13:51:07Z",
+    "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+    "summary": "The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "344fc49173f7",
+    "time": "2026-12-07T11:40:49Z",
+    "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+    "summary": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "85d8146b3df9",
+    "time": "2026-12-07T10:40:03Z",
+    "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+    "summary": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "86f54249482c",
+    "time": "2026-12-07T10:08:30Z",
+    "title": "UK targets near-final tokenized securities framework by mid-2028",
+    "summary": "The FCA will publish guidance on tokenized versions of existing securities in the first quarter of 2027 and plans to consult on tokenized gold in the first half.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "cf28855784db",
     "time": "2026-12-07T00:57:00Z",
     "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
@@ -46,16 +96,6 @@
     "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "7f29513d1845",
-    "time": "2026-12-06T04:35:43Z",
-    "title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
-    "summary": "這兩家公司表示，他們發現了安全系統中的漏洞，並已將此情況揭露給美國國家安全局。",
-    "source": "BBC中文",
-    "source_url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
     "category": "IPO动态",
     "pinned": false
   },
@@ -110,52 +150,12 @@
     "pinned": false
   },
   {
-    "id": "bbce9a28071b",
-    "time": "2026-12-04T20:39:45Z",
-    "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
-    "summary": "Memecoin trading proved Solana could support institutional-scale activity, helping attract financial firms, says the Solana Foundation’s Nick Ducoff.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "3aaae30c09e3",
-    "time": "2026-12-04T19:52:10Z",
-    "title": "Token Terminal to acquire Artemis’ crypto data business",
-    "summary": "Artemis will focus on AI-powered investment research across asset classes, with its crypto data customers moving to Token Terminal.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
     "id": "82af3fbfc994",
     "time": "2026-12-04T18:15:47Z",
     "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
     "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
     "source": "Decrypt",
     "source_url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "6ec4cd5f0c48",
-    "time": "2026-12-04T17:02:57Z",
-    "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-    "summary": "Bitcoin avoided further downside at Friday’s Wall Street open as stocks fell on fresh concerns over Nvidia and OpenAI.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "15fa617755cf",
-    "time": "2026-12-03T22:06:03Z",
-    "title": "Your Coins Are Fine? OpenAI and Anthropic Haven’t Broken RSA Encryption: Report",
-    "summary": "New disclosures from OpenAI and Anthropic sparked a global encryption scare, but people briefed on the findings say RSA-2048 remains intact.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384540/your-coins-are-fine-openai-anthropic-havent-broken-encryption",
     "category": "IPO动态",
     "pinned": false
   },
