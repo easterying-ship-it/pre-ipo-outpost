@@ -10,6 +10,56 @@
     "pinned": true
   },
   {
+    "id": "3f954693567e",
+    "time": "2026-12-07T18:37:57Z",
+    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+    "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "09786303cca0",
+    "time": "2026-12-07T18:16:03Z",
+    "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+    "summary": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "082bb45e841a",
+    "time": "2026-12-07T17:17:35Z",
+    "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
+    "summary": "Bitcoin sought to consolidate a relief bounce of up to 19.4% as US stocks fell after SpaceX and Tesla ended merger talks.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "115321887344",
+    "time": "2026-12-07T16:25:06Z",
+    "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+    "summary": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a \"fire, ready, aim\" reaction, citing Anthropic and OpenAI's assurance that their findings don't affect post-quantum standards.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "7e40aa2603f2",
+    "time": "2026-12-07T15:47:33Z",
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "c482aae1257a",
     "time": "2026-12-07T14:09:15Z",
     "title": "Tesla, SpaceX call off merger over disagreements on valuation",
@@ -90,72 +140,12 @@
     "pinned": false
   },
   {
-    "id": "2a83a40c7ce6",
-    "time": "2026-12-06T07:40:00Z",
-    "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-    "summary": "The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "9a823c14abba",
-    "time": "2026-12-05T20:22:40Z",
-    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "4f9f4fa0942d",
-    "time": "2026-12-05T01:29:08Z",
-    "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-    "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "ea4f8e05bf35",
-    "time": "2026-12-05T00:14:47Z",
-    "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-    "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "b9eb7153d63a",
+    "id": "28b4462c9931",
     "time": "2026-12-04T21:08:03Z",
-    "title": "Ship 43 set for static fire as Booster 24 preps for KSC",
-    "summary": "Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for&#8230;\nThe post Ship 43 set for static fire as Booster 24 preps for KSC appeared first on NASASpaceFlight.com.",
+    "title": "Ship 43 static fires as Booster 24 heads to Port",
+    "summary": "Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16&#8230;\nThe post Ship 43 static fires as Booster 24 heads to Port appeared first on NASASpaceFlight.com.",
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "f6d2d3afa070",
-    "time": "2026-12-04T21:02:42Z",
-    "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-    "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "82af3fbfc994",
-    "time": "2026-12-04T18:15:47Z",
-    "title": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-    "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
     "category": "IPO动态",
     "pinned": false
   },
