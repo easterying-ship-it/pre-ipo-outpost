@@ -10,32 +10,72 @@
     "pinned": true
   },
   {
-    "id": "69e0b1935f1a",
-    "time": "2026-12-09T01:27:31Z",
-    "title": "Anthropic restricts frontier AI models from code-breaking research",
-    "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
+    "id": "5ed4e8f0f41e",
+    "time": "2026-12-09T22:19:32Z",
+    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "71394208e217",
+    "time": "2026-12-09T19:11:23Z",
+    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+    "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "e5c5ec70552c",
+    "time": "2026-12-09T19:00:00Z",
+    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+    "summary": "Anthropic is also releasing a curated page of public artifacts.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "7cbaea05561e",
+    "time": "2026-12-09T18:15:03Z",
+    "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
+    "summary": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "bb23eb662ec2",
+    "time": "2026-12-09T10:51:03Z",
+    "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+    "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
     "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
+    "source_url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
     "pinned": false
   },
   {
-    "id": "ed36e8f37e7c",
-    "time": "2026-12-08T23:54:44Z",
-    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
-    "category": "IPO动态",
+    "id": "b4c6f19b48b2",
+    "time": "2026-12-09T10:01:29Z",
+    "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+    "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
     "pinned": false
   },
   {
-    "id": "86490b35cbdb",
-    "time": "2026-12-08T22:54:27Z",
-    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-    "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "id": "e783590c415a",
+    "time": "2026-12-09T08:53:14Z",
+    "title": "家屬指ChatGPT致兒子死亡　醫生警告使用人工智能有風險",
+    "summary": "資深醫師警告民眾，勿用AI當醫生或心理師。兩名青少年家屬指控ChatGPT鼓勵危險用藥與自殺念頭，導致兒子死亡，並已對OpenAI提告。",
+    "source": "BBC中文",
+    "source_url": "https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/trad?at_medium=RSS&at_campaign=rss",
     "category": "IPO动态",
     "pinned": false
   },
@@ -47,76 +87,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
     "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "6b4239f84a53",
-    "time": "2026-12-08T19:45:07Z",
-    "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-    "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "2ec9b5777c49",
-    "time": "2026-12-08T19:36:24Z",
-    "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-    "summary": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "2b5321dc5f1d",
-    "time": "2026-12-08T15:01:22Z",
-    "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-    "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "e7c3b27b1b33",
-    "time": "2026-12-08T11:00:47Z",
-    "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-    "summary": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "fa7d0a885478",
-    "time": "2026-12-08T10:31:57Z",
-    "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-    "summary": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "d3a96f0ee27a",
-    "time": "2026-12-08T10:12:57Z",
-    "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-    "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "09786303cca0",
-    "time": "2026-12-07T18:16:03Z",
-    "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-    "summary": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-    "category": "IPO动态",
     "pinned": false
   },
   {
