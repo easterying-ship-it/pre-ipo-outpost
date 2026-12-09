@@ -10,6 +10,46 @@
     "pinned": true
   },
   {
+    "id": "69e0b1935f1a",
+    "time": "2026-12-09T01:27:31Z",
+    "title": "Anthropic restricts frontier AI models from code-breaking research",
+    "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "ed36e8f37e7c",
+    "time": "2026-12-08T23:54:44Z",
+    "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+    "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "86490b35cbdb",
+    "time": "2026-12-08T22:54:27Z",
+    "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+    "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "dd337161e958",
+    "time": "2026-12-08T19:46:03Z",
+    "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+    "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
     "id": "6b4239f84a53",
     "time": "2026-12-08T19:45:07Z",
     "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
@@ -57,6 +97,46 @@
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "d3a96f0ee27a",
+    "time": "2026-12-08T10:12:57Z",
+    "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+    "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "09786303cca0",
+    "time": "2026-12-07T18:16:03Z",
+    "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
+    "summary": "Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "28b4462c9931",
+    "time": "2026-12-04T21:08:03Z",
+    "title": "Ship 43 static fires as Booster 24 heads to Port",
+    "summary": "Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16&#8230;\nThe post Ship 43 static fires as Booster 24 heads to Port appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "0411bd5f2a2b",
+    "time": "2026-12-01T15:44:49Z",
+    "title": "Starship V3 build and test timelines point toward rapid cadence",
+    "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX&#8217;s production line at Starbase is&#8230;\nThe post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+    "category": "成份股",
     "pinned": false
   }
 ]
