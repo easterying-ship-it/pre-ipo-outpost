@@ -10,6 +10,36 @@
     "pinned": true
   },
   {
+    "id": "87e791f07eda",
+    "time": "2026-12-10T10:26:36Z",
+    "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+    "summary": "DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "5cd23600d372",
+    "time": "2026-12-10T01:03:24Z",
+    "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
+    "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "0b97e911c369",
+    "time": "2026-12-09T23:10:25Z",
+    "title": "Broadridge pilots stock tokenization for employee shareholders",
+    "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
     "id": "5ed4e8f0f41e",
     "time": "2026-12-09T22:19:32Z",
     "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
@@ -47,36 +77,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
     "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "bb23eb662ec2",
-    "time": "2026-12-09T10:51:03Z",
-    "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-    "summary": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "b4c6f19b48b2",
-    "time": "2026-12-09T10:01:29Z",
-    "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-    "summary": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "e783590c415a",
-    "time": "2026-12-09T08:53:14Z",
-    "title": "家屬指ChatGPT致兒子死亡　醫生警告使用人工智能有風險",
-    "summary": "資深醫師警告民眾，勿用AI當醫生或心理師。兩名青少年家屬指控ChatGPT鼓勵危險用藥與自殺念頭，導致兒子死亡，並已對OpenAI提告。",
-    "source": "BBC中文",
-    "source_url": "https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/trad?at_medium=RSS&at_campaign=rss",
-    "category": "IPO动态",
     "pinned": false
   },
   {
