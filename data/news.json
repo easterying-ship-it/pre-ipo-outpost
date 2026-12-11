@@ -10,6 +10,56 @@
     "pinned": true
   },
   {
+    "id": "50930ef14e71",
+    "time": "2026-12-11T03:51:23Z",
+    "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+    "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "d6f265dac74c",
+    "time": "2026-12-10T21:09:57Z",
+    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+    "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "c55903a03c1f",
+    "time": "2026-12-10T17:56:41Z",
+    "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+    "summary": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "6bc4114e859f",
+    "time": "2026-12-10T14:58:02Z",
+    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+    "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "0d4efe22b7aa",
+    "time": "2026-12-10T13:00:00Z",
+    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "87e791f07eda",
     "time": "2026-12-10T10:26:36Z",
     "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
@@ -17,76 +67,6 @@
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "5cd23600d372",
-    "time": "2026-12-10T01:03:24Z",
-    "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-    "summary": "Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach of ordinary attackers but within the reach of nation-states.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "0b97e911c369",
-    "time": "2026-12-09T23:10:25Z",
-    "title": "Broadridge pilots stock tokenization for employee shareholders",
-    "summary": "The fintech company plans to extend the pilot to all registered shareholders, allowing them to tokenize their shares without losing ownership or voting rights.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "5ed4e8f0f41e",
-    "time": "2026-12-09T22:19:32Z",
-    "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-    "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "71394208e217",
-    "time": "2026-12-09T19:11:23Z",
-    "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-    "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "e5c5ec70552c",
-    "time": "2026-12-09T19:00:00Z",
-    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-    "summary": "Anthropic is also releasing a curated page of public artifacts.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "7cbaea05561e",
-    "time": "2026-12-09T18:15:03Z",
-    "title": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-    "summary": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "dd337161e958",
-    "time": "2026-12-08T19:46:03Z",
-    "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
-    "summary": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop",
-    "category": "成份股",
     "pinned": false
   },
   {
