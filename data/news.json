@@ -10,6 +10,26 @@
     "pinned": true
   },
   {
+    "id": "5ef175e8746b",
+    "time": "2026-12-12T18:00:00Z",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "7e4bf222a261",
+    "time": "2026-12-12T17:27:55Z",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "c91d55fb4d6f",
     "time": "2026-12-11T20:57:05Z",
     "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -46,16 +66,6 @@
     "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "d6f265dac74c",
-    "time": "2026-12-10T21:09:57Z",
-    "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-    "summary": "Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
     "category": "IPO动态",
     "pinned": false
   },
