@@ -10,6 +10,36 @@
     "pinned": true
   },
   {
+    "id": "c91d55fb4d6f",
+    "time": "2026-12-11T20:57:05Z",
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "025802180823",
+    "time": "2026-12-11T18:35:40Z",
+    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+    "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "8b9fa738d7f8",
+    "time": "2026-12-11T16:10:27Z",
+    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "50930ef14e71",
     "time": "2026-12-11T03:51:23Z",
     "title": "Anthropic warns it may be unable to stop AI from deploying itself",
@@ -30,42 +60,22 @@
     "pinned": false
   },
   {
-    "id": "c55903a03c1f",
-    "time": "2026-12-10T17:56:41Z",
-    "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-    "summary": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "6bc4114e859f",
-    "time": "2026-12-10T14:58:02Z",
-    "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-    "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+    "id": "62d56d0f3c4a",
+    "time": "2026-12-10T19:16:03Z",
+    "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+    "summary": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
     "category": "IPO动态",
     "pinned": false
   },
   {
-    "id": "0d4efe22b7aa",
-    "time": "2026-12-10T13:00:00Z",
-    "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-    "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "87e791f07eda",
-    "time": "2026-12-10T10:26:36Z",
-    "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
-    "summary": "DeepSeek could list in Shanghai by mid-2027 at nearly three times its October valuation as it seeks to boost revenue through higher AI model prices.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "id": "0187dcb6ddad",
+    "time": "2026-12-10T17:06:15Z",
+    "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
+    "summary": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
     "category": "IPO动态",
     "pinned": false
   },
@@ -77,16 +87,6 @@
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "0411bd5f2a2b",
-    "time": "2026-12-01T15:44:49Z",
-    "title": "Starship V3 build and test timelines point toward rapid cadence",
-    "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX&#8217;s production line at Starbase is&#8230;\nThe post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
-    "category": "成份股",
     "pinned": false
   }
 ]
