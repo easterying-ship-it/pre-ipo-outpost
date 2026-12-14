@@ -10,6 +10,56 @@
     "pinned": true
   },
   {
+    "id": "ef7e42186c0d",
+    "time": "2026-12-14T19:38:11Z",
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "31ef20fec695",
+    "time": "2026-12-14T19:20:57Z",
+    "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+    "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "d3da87783ea4",
+    "time": "2026-12-14T19:09:41Z",
+    "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+    "summary": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "5f9605819939",
+    "time": "2026-12-14T16:21:38Z",
+    "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+    "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "1b0cd2bfbabe",
+    "time": "2026-12-14T13:00:03Z",
+    "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+    "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "f910edb65762",
     "time": "2026-12-13T19:33:17Z",
     "title": "Claude users’ biggest request is AI safety",
@@ -27,76 +77,6 @@
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
     "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "5ef175e8746b",
-    "time": "2026-12-12T18:00:00Z",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "7e4bf222a261",
-    "time": "2026-12-12T17:27:55Z",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "c91d55fb4d6f",
-    "time": "2026-12-11T20:57:05Z",
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "025802180823",
-    "time": "2026-12-11T18:35:40Z",
-    "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-    "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "8b9fa738d7f8",
-    "time": "2026-12-11T16:10:27Z",
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "62d56d0f3c4a",
-    "time": "2026-12-10T19:16:03Z",
-    "title": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
-    "summary": "Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "0187dcb6ddad",
-    "time": "2026-12-10T17:06:15Z",
-    "title": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
-    "summary": "Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
-    "category": "IPO动态",
     "pinned": false
   },
   {
