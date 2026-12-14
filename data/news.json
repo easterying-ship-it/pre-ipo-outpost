@@ -10,6 +10,26 @@
     "pinned": true
   },
   {
+    "id": "f910edb65762",
+    "time": "2026-12-13T19:33:17Z",
+    "title": "Claude users’ biggest request is AI safety",
+    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "6b9545e62f00",
+    "time": "2026-12-13T13:23:52Z",
+    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+    "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with&#8230;\nThe post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
     "id": "5ef175e8746b",
     "time": "2026-12-12T18:00:00Z",
     "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
@@ -56,16 +76,6 @@
     "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
     "source": "TechCrunch",
     "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "50930ef14e71",
-    "time": "2026-12-11T03:51:23Z",
-    "title": "Anthropic warns it may be unable to stop AI from deploying itself",
-    "summary": "Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "IPO动态",
     "pinned": false
   },
