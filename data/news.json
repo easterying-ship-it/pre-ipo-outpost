@@ -10,10 +10,50 @@
     "pinned": true
   },
   {
+    "id": "53560cde949b",
+    "time": "2026-12-15T11:39:06Z",
+    "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+    "summary": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "79b4d042a447",
+    "time": "2026-12-14T22:58:33Z",
+    "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+    "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,&#8230;\nThe post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "fbfe987bf092",
+    "time": "2026-12-14T20:41:52Z",
+    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "summary": "Perplexity's pivot to enterprise AI is working.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "5647b812d777",
+    "time": "2026-12-14T20:36:02Z",
+    "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
+    "summary": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of accuracy.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
     "id": "ef7e42186c0d",
     "time": "2026-12-14T19:38:11Z",
     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
+    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
     "source": "TechCrunch",
     "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
     "category": "IPO动态",
@@ -40,32 +80,12 @@
     "pinned": false
   },
   {
-    "id": "5f9605819939",
-    "time": "2026-12-14T16:21:38Z",
-    "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
-    "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "1b0cd2bfbabe",
     "time": "2026-12-14T13:00:03Z",
     "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
     "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "f910edb65762",
-    "time": "2026-12-13T19:33:17Z",
-    "title": "Claude users’ biggest request is AI safety",
-    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
     "category": "IPO动态",
     "pinned": false
   },
