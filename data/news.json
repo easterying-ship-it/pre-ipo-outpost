@@ -10,6 +10,46 @@
     "pinned": true
   },
   {
+    "id": "0e7393058e0b",
+    "time": "2026-12-16T19:46:03Z",
+    "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+    "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "373ec682eaf1",
+    "time": "2026-12-16T15:54:58Z",
+    "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "4773f4253dff",
+    "time": "2026-12-16T13:01:02Z",
+    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+    "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "42fb0253fdba",
+    "time": "2026-12-16T10:26:07Z",
+    "title": "ZKsync votes to end mandatory tokenholder approval for protocol upgrades",
+    "summary": "The proposal is part of a November governance overhaul that removed the ZKsync Guardians and transferred their veto powers to the ZKsync Foundation.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/zksync-protocol-upgrades-pass-without-tokenholder-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
     "id": "e845cca07dc0",
     "time": "2026-12-16T04:48:17Z",
     "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
@@ -70,16 +110,6 @@
     "pinned": false
   },
   {
-    "id": "bb5102822859",
-    "time": "2026-12-15T18:44:04Z",
-    "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-    "summary": "The fund will value Stripe at $159 billion.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "519f0af19f19",
     "time": "2026-12-15T17:29:27Z",
     "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
@@ -90,26 +120,6 @@
     "pinned": false
   },
   {
-    "id": "700055e6acd3",
-    "time": "2026-12-15T17:25:56Z",
-    "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-    "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "53560cde949b",
-    "time": "2026-12-15T11:39:06Z",
-    "title": "Euroclear, French central bank launch tokenized debt in $322B market",
-    "summary": "France’s central bank and Euroclear have launched infrastructure for tokenized commercial paper, with eight issuers expected to join the first wave.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
     "id": "79b4d042a447",
     "time": "2026-12-14T22:58:33Z",
     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -117,26 +127,6 @@
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
     "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "5647b812d777",
-    "time": "2026-12-14T20:36:02Z",
-    "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-    "summary": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels of accuracy.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "d3da87783ea4",
-    "time": "2026-12-14T19:09:41Z",
-    "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
-    "summary": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-    "category": "IPO动态",
     "pinned": false
   },
   {
