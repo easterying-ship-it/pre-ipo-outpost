@@ -10,6 +10,96 @@
     "pinned": true
   },
   {
+    "id": "e845cca07dc0",
+    "time": "2026-12-16T04:48:17Z",
+    "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+    "summary": "Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。",
+    "source": "BBC中文",
+    "source_url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "c06d8352ec4d",
+    "time": "2026-12-15T23:35:00Z",
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "1a6c5663e2af",
+    "time": "2026-12-15T21:47:40Z",
+    "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+    "summary": "The regulatory relief could open new trading and settlement channels for the $16 trillion US ETF industry without requiring issuers to create separate funds.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "cb13ecbe02a5",
+    "time": "2026-12-15T21:10:26Z",
+    "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+    "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "3e16950c9de6",
+    "time": "2026-12-15T19:16:03Z",
+    "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+    "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "4ee74ade3a17",
+    "time": "2026-12-15T18:46:03Z",
+    "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+    "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "bb5102822859",
+    "time": "2026-12-15T18:44:04Z",
+    "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
+    "summary": "The fund will value Stripe at $159 billion.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "519f0af19f19",
+    "time": "2026-12-15T17:29:27Z",
+    "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+    "summary": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "700055e6acd3",
+    "time": "2026-12-15T17:25:56Z",
+    "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+    "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "53560cde949b",
     "time": "2026-12-15T11:39:06Z",
     "title": "Euroclear, French central bank launch tokenized debt in $322B market",
@@ -30,16 +120,6 @@
     "pinned": false
   },
   {
-    "id": "fbfe987bf092",
-    "time": "2026-12-14T20:41:52Z",
-    "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-    "summary": "Perplexity's pivot to enterprise AI is working.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "5647b812d777",
     "time": "2026-12-14T20:36:02Z",
     "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
@@ -50,42 +130,12 @@
     "pinned": false
   },
   {
-    "id": "ef7e42186c0d",
-    "time": "2026-12-14T19:38:11Z",
-    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-    "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "31ef20fec695",
-    "time": "2026-12-14T19:20:57Z",
-    "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-    "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "d3da87783ea4",
     "time": "2026-12-14T19:09:41Z",
     "title": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
     "summary": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem.",
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "1b0cd2bfbabe",
-    "time": "2026-12-14T13:00:03Z",
-    "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
-    "summary": "UK lawmakers will assess the economic benefits and security risks of digital assets ahead of the introduction of new crypto regulations in 2027.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "IPO动态",
     "pinned": false
   },
