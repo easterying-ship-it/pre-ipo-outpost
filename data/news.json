@@ -10,6 +10,36 @@
     "pinned": true
   },
   {
+    "id": "49d0312c4105",
+    "time": "2026-12-17T00:21:58Z",
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "798516533fbb",
+    "time": "2026-12-16T22:15:02Z",
+    "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
+    "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "7de73ca7c61d",
+    "time": "2026-12-16T20:36:03Z",
+    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+    "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "0e7393058e0b",
     "time": "2026-12-16T19:46:03Z",
     "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
@@ -60,16 +90,6 @@
     "pinned": false
   },
   {
-    "id": "c06d8352ec4d",
-    "time": "2026-12-15T23:35:00Z",
-    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-    "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "1a6c5663e2af",
     "time": "2026-12-15T21:47:40Z",
     "title": "WisdomTree secures SEC relief for tokenized ETF shares",
@@ -77,16 +97,6 @@
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "cb13ecbe02a5",
-    "time": "2026-12-15T21:10:26Z",
-    "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
-    "summary": "Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
     "pinned": false
   },
   {
