@@ -10,6 +10,16 @@
     "pinned": true
   },
   {
+    "id": "ab969bf6d3e3",
+    "time": "2026-12-17T22:02:28Z",
+    "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+    "summary": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "4f4658122f79",
     "time": "2026-12-17T17:06:05Z",
     "title": "Kraken's Parent Unveils New Way to Buy Into Private Companies Before They IPO",
@@ -27,16 +37,6 @@
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "49d0312c4105",
-    "time": "2026-12-17T00:21:58Z",
-    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-    "category": "IPO动态",
     "pinned": false
   },
   {
@@ -90,36 +90,6 @@
     "pinned": false
   },
   {
-    "id": "3e16950c9de6",
-    "time": "2026-12-15T19:16:03Z",
-    "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
-    "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "4ee74ade3a17",
-    "time": "2026-12-15T18:46:03Z",
-    "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-    "summary": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "519f0af19f19",
-    "time": "2026-12-15T17:29:27Z",
-    "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-    "summary": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "79b4d042a447",
     "time": "2026-12-14T22:58:33Z",
     "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
@@ -137,16 +107,6 @@
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
     "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "28b4462c9931",
-    "time": "2026-12-04T21:08:03Z",
-    "title": "Ship 43 static fires as Booster 24 heads to Port",
-    "summary": "Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16&#8230;\nThe post Ship 43 static fires as Booster 24 heads to Port appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/",
-    "category": "IPO动态",
     "pinned": false
   }
 ]
