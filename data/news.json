@@ -10,10 +10,30 @@
     "pinned": true
   },
   {
+    "id": "1a7c86d06e0a",
+    "time": "2026-12-18T20:48:26Z",
+    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "26cff5445af1",
+    "time": "2026-12-18T20:42:03Z",
+    "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+    "summary": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "88a459751d85",
     "time": "2026-12-18T16:00:00Z",
     "title": "OpenAI adds live video chat to ChatGPT",
-    "summary": "The feature is powered by a new model called GPT-Live-1.2",
+    "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
     "source": "TechCrunch",
     "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
     "category": "IPO动态",
@@ -60,16 +80,6 @@
     "pinned": false
   },
   {
-    "id": "6717ec7bb0f4",
-    "time": "2026-12-17T13:00:00Z",
-    "title": "Tokenized stocks find an unlikely growth engine in memecoins",
-    "summary": "A Birdeye report found that tokenized stocks were the fastest-growing real-world asset class in 2026, with memecoin pairings helping fuel trading volumes.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
     "id": "798516533fbb",
     "time": "2026-12-16T22:15:02Z",
     "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy",
@@ -86,16 +96,6 @@
     "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "0e7393058e0b",
-    "time": "2026-12-16T19:46:03Z",
-    "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-    "summary": "The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers seek evidence of how quickly artificial intelligence is accelerating the development of its own successors.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
     "category": "IPO动态",
     "pinned": false
   },
