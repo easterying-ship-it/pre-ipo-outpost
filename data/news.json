@@ -10,6 +10,36 @@
     "pinned": true
   },
   {
+    "id": "88a459751d85",
+    "time": "2026-12-18T16:00:00Z",
+    "title": "OpenAI adds live video chat to ChatGPT",
+    "summary": "The feature is powered by a new model called GPT-Live-1.2",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "1d8881af18b9",
+    "time": "2026-12-18T14:35:31Z",
+    "title": "Bitget secures Dubai license for spot and margin crypto trading",
+    "summary": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "5ec885825fe4",
+    "time": "2026-12-18T13:07:43Z",
+    "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+    "summary": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "ab969bf6d3e3",
     "time": "2026-12-17T22:02:28Z",
     "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
@@ -67,16 +97,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "4773f4253dff",
-    "time": "2026-12-16T13:01:02Z",
-    "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
-    "summary": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
-    "category": "市场数据",
     "pinned": false
   },
   {
