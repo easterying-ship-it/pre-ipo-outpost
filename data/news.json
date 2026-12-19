@@ -10,10 +10,10 @@
     "pinned": true
   },
   {
-    "id": "14cb895b6acd",
+    "id": "6d1c681dd86e",
     "time": "2026-12-19T06:01:22Z",
-    "title": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
-    "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster&#8230;\nThe post Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
+    "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+    "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship&#8230;\nThe post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
     "category": "成份股",
@@ -96,16 +96,6 @@
     "summary": "Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy concerns even as blind tests expose the limitations of its much hyped ability to read lips.",
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "7de73ca7c61d",
-    "time": "2026-12-16T20:36:03Z",
-    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-    "summary": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
     "category": "IPO动态",
     "pinned": false
   },
