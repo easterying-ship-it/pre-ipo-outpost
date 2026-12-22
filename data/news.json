@@ -10,6 +10,26 @@
     "pinned": true
   },
   {
+    "id": "4f6b4a27f066",
+    "time": "2026-12-22T04:23:25Z",
+    "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
+    "summary": "這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。",
+    "source": "BBC中文",
+    "source_url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "828ea773da2c",
+    "time": "2026-12-21T21:35:40Z",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "0745274a544c",
     "time": "2026-12-21T19:30:00Z",
     "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
@@ -110,36 +130,6 @@
     "pinned": false
   },
   {
-    "id": "8b1435b75289",
-    "time": "2026-12-20T04:17:49Z",
-    "title": "Starship Flight 16 moving into attempt 2 following Ground Side Issue",
-    "summary": "Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch&#8230;\nThe post Starship Flight 16 moving into attempt 2 following Ground Side Issue appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "15551e8b23f5",
-    "time": "2026-12-19T20:05:57Z",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "6d1c681dd86e",
-    "time": "2026-12-19T06:01:22Z",
-    "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-    "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship&#8230;\nThe post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
     "id": "5ec885825fe4",
     "time": "2026-12-18T13:07:43Z",
     "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
@@ -147,26 +137,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "79b4d042a447",
-    "time": "2026-12-14T22:58:33Z",
-    "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-    "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,&#8230;\nThe post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "6b9545e62f00",
-    "time": "2026-12-13T13:23:52Z",
-    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-    "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with&#8230;\nThe post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
-    "category": "成份股",
     "pinned": false
   }
 ]
