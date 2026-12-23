@@ -10,6 +10,16 @@
     "pinned": true
   },
   {
+    "id": "3d1a442e49b6",
+    "time": "2026-12-23T14:34:13Z",
+    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
+    "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
     "id": "9794219b6f32",
     "time": "2026-12-23T10:44:56Z",
     "title": "French working group wants Paris to become a tokenized stock hub by 2030",
@@ -37,6 +47,16 @@
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "7a1f8799d230",
+    "time": "2026-12-22T22:59:33Z",
+    "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+    "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in&#8230;\nThe post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+    "category": "成份股",
     "pinned": false
   },
   {
@@ -90,16 +110,6 @@
     "pinned": false
   },
   {
-    "id": "d44409ca30d8",
-    "time": "2026-12-21T18:05:35Z",
-    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-    "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "be911ab11aaf",
     "time": "2026-12-21T10:37:09Z",
     "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
@@ -117,6 +127,46 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
     "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "dce891683f4c",
+    "time": "2026-12-20T04:17:49Z",
+    "title": "Starship Flight 16 conducts first double catch mission",
+    "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23&#8230;\nThe post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "6d1c681dd86e",
+    "time": "2026-12-19T06:01:22Z",
+    "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+    "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship&#8230;\nThe post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "79b4d042a447",
+    "time": "2026-12-14T22:58:33Z",
+    "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
+    "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,&#8230;\nThe post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "6b9545e62f00",
+    "time": "2026-12-13T13:23:52Z",
+    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
+    "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with&#8230;\nThe post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
+    "category": "成份股",
     "pinned": false
   }
 ]
