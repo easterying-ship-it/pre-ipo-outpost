@@ -10,6 +10,26 @@
     "pinned": true
   },
   {
+    "id": "385a08298412",
+    "time": "2026-12-23T22:36:15Z",
+    "title": "Humanity now has its first Fully Recoverable Rocket",
+    "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class&#8230;\nThe post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "460a49e98928",
+    "time": "2026-12-23T18:51:10Z",
+    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+    "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "3d1a442e49b6",
     "time": "2026-12-23T14:34:13Z",
     "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
@@ -90,16 +110,6 @@
     "pinned": false
   },
   {
-    "id": "0745274a544c",
-    "time": "2026-12-21T19:30:00Z",
-    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-    "summary": "Pricing will remain the same for both models.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "4511fc6383ae",
     "time": "2026-12-21T19:01:03Z",
     "title": "Top 10 Best-Performing Crypto Assets of 2026",
@@ -107,26 +117,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
     "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "be911ab11aaf",
-    "time": "2026-12-21T10:37:09Z",
-    "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-    "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "68b02a2313a0",
-    "time": "2026-12-21T09:50:01Z",
-    "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
-    "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
-    "category": "IPO动态",
     "pinned": false
   },
   {
