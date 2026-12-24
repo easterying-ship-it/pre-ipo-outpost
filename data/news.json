@@ -10,6 +10,16 @@
     "pinned": true
   },
   {
+    "id": "9ad51567d2c3",
+    "time": "2026-12-24T22:32:42Z",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "2d0f5f5fbe79",
     "time": "2026-12-24T17:31:54Z",
     "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
@@ -70,16 +80,6 @@
     "pinned": false
   },
   {
-    "id": "9daea5491819",
-    "time": "2026-12-23T09:38:14Z",
-    "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-    "summary": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "7a1f8799d230",
     "time": "2026-12-22T22:59:33Z",
     "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
@@ -136,16 +136,6 @@
     "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,&#8230;\nThe post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com.",
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "6b9545e62f00",
-    "time": "2026-12-13T13:23:52Z",
-    "title": "Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC",
-    "summary": "SpaceX is pushing for Flight 16 to launch before the end of the year, with&#8230;\nThe post Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/",
     "category": "成份股",
     "pinned": false
   }
