@@ -10,6 +10,16 @@
     "pinned": true
   },
   {
+    "id": "0a2121aba406",
+    "time": "2026-12-28T11:56:31Z",
+    "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+    "summary": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
     "id": "9ad51567d2c3",
     "time": "2026-12-24T22:32:42Z",
     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -17,16 +27,6 @@
     "source": "TechCrunch",
     "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "2d0f5f5fbe79",
-    "time": "2026-12-24T17:31:54Z",
-    "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-    "summary": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
     "pinned": false
   },
   {
@@ -86,16 +86,6 @@
     "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship&#8230;\nThe post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "79b4d042a447",
-    "time": "2026-12-14T22:58:33Z",
-    "title": "Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week",
-    "summary": "Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,&#8230;\nThe post Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-121426/",
     "category": "成份股",
     "pinned": false
   }
