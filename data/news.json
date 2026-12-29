@@ -10,6 +10,26 @@
     "pinned": true
   },
   {
+    "id": "a5a8eb429266",
+    "time": "2026-12-29T17:30:20Z",
+    "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+    "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "dbc52d1e36c4",
+    "time": "2026-12-29T12:51:46Z",
+    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+    "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
     "id": "934526ab6832",
     "time": "2026-12-29T00:20:45Z",
     "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
@@ -57,16 +77,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "0a2121aba406",
-    "time": "2026-12-28T11:56:31Z",
-    "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
-    "summary": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief, provided ownership changes are reflected in official registers.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
     "pinned": false
   },
   {
