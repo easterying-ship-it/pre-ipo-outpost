@@ -10,6 +10,46 @@
     "pinned": true
   },
   {
+    "id": "09ace1200ecf",
+    "time": "2026-12-28T21:14:45Z",
+    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+    "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "49c902d93f0f",
+    "time": "2026-12-28T20:56:12Z",
+    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
+    "id": "ebf6ebb255cf",
+    "time": "2026-12-28T20:33:01Z",
+    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "a5f2874f635d",
+    "time": "2026-12-28T18:56:30Z",
+    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+    "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "0a2121aba406",
     "time": "2026-12-28T11:56:31Z",
     "title": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
@@ -20,42 +60,12 @@
     "pinned": false
   },
   {
-    "id": "9ad51567d2c3",
-    "time": "2026-12-24T22:32:42Z",
-    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "385a08298412",
     "time": "2026-12-23T22:36:15Z",
     "title": "Humanity now has its first Fully Recoverable Rocket",
     "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class&#8230;\nThe post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com.",
     "source": "NASASpaceFlight",
     "source_url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "3d1a442e49b6",
-    "time": "2026-12-23T14:34:13Z",
-    "title": "From Screen Price to Wallet: How a Tokenized Stock Swap Actually Works",
-    "summary": "A tokenized stock's swap quote can differ from the share price on screen. Here's why—and how it works, from issuer to solver to wallet.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385634/from-screen-price-to-wallet-how-a-tokenized-stock-swap-actually-works",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "c2932c6d46a7",
-    "time": "2026-12-23T10:43:50Z",
-    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-    "summary": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
     "category": "IPO动态",
     "pinned": false
   },
