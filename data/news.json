@@ -10,6 +10,26 @@
     "pinned": true
   },
   {
+    "id": "0d42b735c914",
+    "time": "2026-12-29T22:41:56Z",
+    "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+    "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed&#8230;\nThe post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "8bb81e4cdd39",
+    "time": "2026-12-29T19:44:30Z",
+    "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+    "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal ",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "a5a8eb429266",
     "time": "2026-12-29T17:30:20Z",
     "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
@@ -26,36 +46,6 @@
     "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "934526ab6832",
-    "time": "2026-12-29T00:20:45Z",
-    "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
-    "summary": "Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
-    "id": "09ace1200ecf",
-    "time": "2026-12-28T21:14:45Z",
-    "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-    "summary": "Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "49c902d93f0f",
-    "time": "2026-12-28T20:56:12Z",
-    "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-    "summary": "The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "市场数据",
     "pinned": false
   },
