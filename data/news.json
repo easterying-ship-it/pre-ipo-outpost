@@ -10,6 +10,16 @@
     "pinned": true
   },
   {
+    "id": "f4313bb814e3",
+    "time": "2026-12-30T17:46:32Z",
+    "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+    "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "63e45d33f3e7",
     "time": "2026-12-30T11:00:00Z",
     "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
@@ -17,16 +27,6 @@
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "0d42b735c914",
-    "time": "2026-12-29T22:41:56Z",
-    "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
-    "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed&#8230;\nThe post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
-    "category": "成份股",
     "pinned": false
   },
   {
@@ -50,16 +50,6 @@
     "pinned": false
   },
   {
-    "id": "dbc52d1e36c4",
-    "time": "2026-12-29T12:51:46Z",
-    "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
-    "summary": "The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "市场数据",
-    "pinned": false
-  },
-  {
     "id": "ebf6ebb255cf",
     "time": "2026-12-28T20:33:01Z",
     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -77,46 +67,6 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
     "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "385a08298412",
-    "time": "2026-12-23T22:36:15Z",
-    "title": "Humanity now has its first Fully Recoverable Rocket",
-    "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class&#8230;\nThe post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "7a1f8799d230",
-    "time": "2026-12-22T22:59:33Z",
-    "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
-    "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in&#8230;\nThe post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "dce891683f4c",
-    "time": "2026-12-20T04:17:49Z",
-    "title": "Starship Flight 16 conducts first double catch mission",
-    "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23&#8230;\nThe post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
-    "category": "成份股",
-    "pinned": false
-  },
-  {
-    "id": "6d1c681dd86e",
-    "time": "2026-12-19T06:01:22Z",
-    "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-    "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship&#8230;\nThe post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
-    "source": "NASASpaceFlight",
-    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-    "category": "成份股",
     "pinned": false
   }
 ]
