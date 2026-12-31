@@ -10,6 +10,26 @@
     "pinned": true
   },
   {
+    "id": "c7599809c011",
+    "time": "2026-12-30T20:04:25Z",
+    "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+    "summary": "Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security.",
+    "source": "CoinTelegraph",
+    "source_url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "4eacdc23b6b2",
+    "time": "2026-12-30T18:46:04Z",
+    "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+    "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
     "id": "f4313bb814e3",
     "time": "2026-12-30T17:46:32Z",
     "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
@@ -27,6 +47,16 @@
     "source": "CoinTelegraph",
     "source_url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "0d42b735c914",
+    "time": "2026-12-29T22:41:56Z",
+    "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
+    "summary": "SpaceX has unveiled Lunarlink, a constellation of up to 605 satellites designed to bring high-speed&#8230;\nThe post SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+    "category": "成份股",
     "pinned": false
   },
   {
@@ -67,6 +97,46 @@
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
     "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "385a08298412",
+    "time": "2026-12-23T22:36:15Z",
+    "title": "Humanity now has its first Fully Recoverable Rocket",
+    "summary": "SpaceX has done something no one else has: brought back all stages of an orbital-class&#8230;\nThe post Humanity now has its first Fully Recoverable Rocket appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/",
+    "category": "IPO动态",
+    "pinned": false
+  },
+  {
+    "id": "7a1f8799d230",
+    "time": "2026-12-22T22:59:33Z",
+    "title": "Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship",
+    "summary": "In the next-to-last week of 2026, launch providers plan to launch from various sites in&#8230;\nThe post Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/launch-preview-122226/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "dce891683f4c",
+    "time": "2026-12-20T04:17:49Z",
+    "title": "Starship Flight 16 conducts first double catch mission",
+    "summary": "SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23&#8230;\nThe post Starship Flight 16 conducts first double catch mission appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "6d1c681dd86e",
+    "time": "2026-12-19T06:01:22Z",
+    "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
+    "summary": "SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship&#8230;\nThe post Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A appeared first on NASASpaceFlight.com.",
+    "source": "NASASpaceFlight",
+    "source_url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
+    "category": "成份股",
     "pinned": false
   }
 ]
