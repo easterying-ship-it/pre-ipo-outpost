@@ -10,6 +10,26 @@
     "pinned": true
   },
   {
+    "id": "d4d85aefa59b",
+    "time": "2026-12-31T18:30:00Z",
+    "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+    "source": "TechCrunch",
+    "source_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "category": "成份股",
+    "pinned": false
+  },
+  {
+    "id": "8595f8d5befa",
+    "time": "2026-12-31T18:01:03Z",
+    "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+    "summary": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+    "source": "Decrypt",
+    "source_url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+    "category": "市场数据",
+    "pinned": false
+  },
+  {
     "id": "c7599809c011",
     "time": "2026-12-30T20:04:25Z",
     "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
@@ -40,16 +60,6 @@
     "pinned": false
   },
   {
-    "id": "63e45d33f3e7",
-    "time": "2026-12-30T11:00:00Z",
-    "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-    "summary": "Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027.",
-    "source": "CoinTelegraph",
-    "source_url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
     "id": "0d42b735c914",
     "time": "2026-12-29T22:41:56Z",
     "title": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
@@ -76,26 +86,6 @@
     "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.",
     "source": "Decrypt",
     "source_url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "ebf6ebb255cf",
-    "time": "2026-12-28T20:33:01Z",
-    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-    "source": "TechCrunch",
-    "source_url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "category": "IPO动态",
-    "pinned": false
-  },
-  {
-    "id": "a5f2874f635d",
-    "time": "2026-12-28T18:56:30Z",
-    "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-    "summary": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
-    "source": "Decrypt",
-    "source_url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
     "category": "IPO动态",
     "pinned": false
   },
